@@ -130,7 +130,7 @@ Coming Soon.
 **Insan Matin Hanif**
 
 Undergraduate Student  
-Department of Informatics Engineering Education  
+Department of Electronic Engineering
 Universitas Negeri Padang
 
 GitHub: https://github.com/insanhanif
