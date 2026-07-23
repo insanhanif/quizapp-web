@@ -1,55 +1,75 @@
-# QuizApp
+<div align="center">
 
-> A web-based quiz application developed using Laravel to support online learning evaluation in vocational schools.
+# 🎓 QuizApp
+
+### Web-Based Quiz Application for Learning Evaluation
+
+A web-based quiz application developed using **Laravel** to support online learning evaluation with **Administrator**, **Teacher**, and **Student** roles.
+
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
+![License](https://img.shields.io/badge/License-Academic-success)
+
+</div>
 
 ---
 
-## 📚 Overview
+# 📖 About
 
-QuizApp is a web-based learning evaluation system designed to help teachers create and manage online quizzes efficiently. The application provides three different user roles: Administrator, Teacher, and Student.
+QuizApp is a web-based learning evaluation system developed to facilitate online quizzes in vocational schools. The application enables teachers to create question banks, manage quizzes, evaluate student performance, and monitor learning outcomes through an analytics dashboard.
 
-This application was developed as an Undergraduate Final Project (Thesis) at **Universitas Negeri Padang**.
+This project was developed as an undergraduate thesis in the **Department of Informatics Engineering Education, Universitas Negeri Padang**.
 
 ---
 
-## ✨ Features
+# ✨ Features
 
-### 👨‍💼 Administrator
+## 👨‍💼 Administrator
+
 - Dashboard
 - Manage Teacher Accounts
 - Manage Student Accounts
-- Manage Classes
+- Manage Classrooms
 - Manage Subjects
 
-### 👨‍🏫 Teacher
+---
+
+## 👨‍🏫 Teacher
+
 - Dashboard
-- Question Category Management
-- Question Bank Management
-- Quiz Management
-- Quiz Result Management
+- Manage Question Categories
+- Manage Question Bank
+- Create & Manage Quizzes
+- View Quiz Results
 - Learning Analytics Dashboard
 
-### 👨‍🎓 Student
+---
+
+## 👨‍🎓 Student
+
 - Join Quiz
+- Submit Answers
 - View Quiz Results
 - Quiz History
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Technology Stack
 
-| Technology | Version |
-|------------|----------|
-| Laravel | 12 |
-| PHP | 8.2+ |
-| MySQL | 8 |
-| Bootstrap | 5 |
+| Technology | Description |
+|------------|-------------|
+| Laravel 12 | Backend Framework |
+| PHP 8.2+ | Programming Language |
+| MySQL | Database |
+| Bootstrap 5 | Frontend Framework |
 | Blade | Template Engine |
-| Vite | Latest |
+| Vite | Asset Bundler |
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
 app/
@@ -60,32 +80,33 @@ public/
 resources/
 routes/
 storage/
+tests/
 ```
 
 ---
 
-## 🚀 Installation
+# 🚀 Installation
 
-Clone repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/insanhanif/quizapp-web.git
 ```
 
-Go to project
+### Go to Project
 
 ```bash
 cd quizapp-web
 ```
 
-Install dependencies
+### Install Dependencies
 
 ```bash
 composer install
 npm install
 ```
 
-Copy environment
+### Configure Environment
 
 ```bash
 cp .env.example .env
@@ -97,7 +118,11 @@ Generate application key
 php artisan key:generate
 ```
 
-Configure database inside `.env`
+Edit your database configuration inside
+
+```
+.env
+```
 
 Run migration
 
@@ -111,7 +136,7 @@ Build assets
 npm run build
 ```
 
-Run application
+Run server
 
 ```bash
 php artisan serve
@@ -119,24 +144,69 @@ php artisan serve
 
 ---
 
-## 📸 Screenshots
+# 📸 Application Preview
 
-Coming Soon.
+> Screenshots will be added after the final release.
+
+| Login Page| Administrator Dashboard |
+|-------|-----------|
+| <img width="1900" height="943" alt="image" src="https://github.com/user-attachments/assets/5953a3f2-e09d-4ad4-84f6-f428e1fc9a95" />
+ | <img width="1896" height="945" alt="image" src="https://github.com/user-attachments/assets/0806a3e2-8d62-4600-9d74-4be83f7ae0ea" />
+ |
+
+| Teacher Dashboard | Question Bank |
+|---------------|-----------|
+| <img width="1896" height="946" alt="image" src="https://github.com/user-attachments/assets/0c74a39a-8b69-4f9b-be6c-e656d218a0c2" />
+ | <img width="938" height="473" alt="image" src="https://github.com/user-attachments/assets/dd3b3afc-8e1d-428d-9986-090685b5a971" />
+ |
+
+| Quiz Page | Analytics Dashboard |
+|---------------|-----------|
+| <img width="638" height="342" alt="image" src="https://github.com/user-attachments/assets/08072892-bfde-4a0a-80f5-11b860bfa22d" />
+ | <img width="939" height="474" alt="image" src="https://github.com/user-attachments/assets/d101883a-9042-4dfd-af42-b892467b11f1" />
+ |
+---
+
+# 🎯 Main Functionalities
+
+- Authentication System
+- Role-Based Access Control
+- Question Bank Management
+- Quiz Management
+- Online Quiz
+- Automatic Scoring
+- Student Result Management
+- Learning Analytics Dashboard
+- Responsive User Interface
 
 ---
 
-## 👨‍💻 Developer
+# 👨‍💻 Developer
 
 **Insan Matin Hanif**
 
-Undergraduate Student  
+Undergraduate Student
+
 Department of Electronic Engineering
+
+Faculty of Engineering
+
 Universitas Negeri Padang
 
-GitHub: https://github.com/insanhanif
+GitHub
+
+> https://github.com/insanhanif
 
 ---
 
-## 📄 License
+# 📄 License
 
 This project was developed for academic purposes as part of an undergraduate thesis at Universitas Negeri Padang.
+
+---
+
+<div align="center">
+
+⭐ If you find this project useful, consider giving it a star.
+
+</div>
