@@ -1,0 +1,50 @@
+:root {
+    --primary: #0d6efd;
+    --success: #198754;
+    --danger: #dc3545;
+    --warning: #ffc107;
+    --background: #f8f9fa;
+    --card-radius: 18px;
+    --transition: 0.25s;
+    --pink: #e60aa8;
+}
+
+/* ======================================================
+| QUIZ LAYOUT
+====================================================== */
+.quiz-layout {
+    background: #f5f7fb;
+}
+
+.quiz-wrapper {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.quiz-header {
+    background: #fff;
+    border-radius: 16px;
+    padding: 22px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.08);
+    margin-bottom: 25px;
+}
+
+.quiz-timer {
+    background: #0d6efd;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.quiz-content {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.08);
+}

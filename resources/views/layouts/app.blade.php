@@ -1,36 +1,50 @@
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="csrf-token" content="{{ csrf_token() }}">
 
-        <title>{{ config('app.name', 'Laravel') }}</title>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ config('app.name', 'Quizify') }}</title>
 
-        <!-- Fonts -->
-        <link rel="preconnect" href="https://fonts.bunny.net">
-        <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
+    @vite([
+        'resources/css/app.css',
+        'resources/js/app.js'
+    ])
 
-        <!-- Scripts -->
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
-    </head>
-    <body class="font-sans antialiased">
-        <div class="min-h-screen bg-gray-100">
-            @include('layouts.navigation')
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
 
-            <!-- Page Heading -->
-            @isset($header)
-                <header class="bg-white shadow">
-                    <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
-                        {{ $header }}
-                    </div>
-                </header>
-            @endisset
+<body
+    data-toast="{{ session('success') ?? session('error') ?? session('warning') ?? session('info') }}"
+    data-toast-type="{{ session('success') ? 'success' : (session('error') ? 'error' : (session('warning') ? 'warning' : (session('info') ? 'info' : ''))) }}">
+    
+    <div class="wrapper">
+        {{-- Sidebar --}}
+        @include('partials.sidebar')
 
-            <!-- Page Content -->
-            <main>
-                {{ $slot }}
+        {{-- Overlay Mobile --}}
+        <div class="sidebar-overlay"></div>
+
+        {{-- Main Content --}}
+        <div class="main-content">
+            {{-- Navbar --}}
+            @include('partials.navbar')
+
+            {{-- Page Content --}}
+            <main class="container-fluid py-4">
+                @yield('header')
+                @yield('content')
             </main>
+
+            <footer class="app-footer">
+                © {{ date('Y') }} Quizify - Smart Online Quiz Platform
+            </footer>
         </div>
-    </body>
+    </div>
+
+    @include('partials.profile-modal')
+    @stack('scripts')
+</body>
+
 </html>

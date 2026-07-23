@@ -1,3 +1,81 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "admin-lte/dist/css/adminlte.min.css";
+@import "./quizify.css";
+@import "./auth.css";
+@import "./dashboard.css";
+
+/* =====================================================
+|   QUESTION BUILDER
+===================================================== */
+.question-section {
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.question-section-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #edf0f2;
+}
+
+.question-tip {
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.answer-card {
+    position: relative;
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 16px;
+    transition: 0.25s ease;
+}
+
+.answer-card:hover {
+    border-color: #0d6efd;
+    transform: translateY(-2px);
+    box-shadow: 0 0.4rem 0.9rem rgba(0, 0, 0, 0.08);
+}
+
+.answer-card.active {
+    background: #eef5ff;
+    border-color: #0d6efd;
+}
+
+.answer-label {
+    width: 48px;
+    justify-content: center;
+    background: #f8f9fa;
+    font-weight: 700;
+}
+
+.answer-card.active .answer-label {
+    background: #0d6efd;
+    color: white;
+}
+
+.answer-radio {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.answer-correct {
+    display: none;
+    position: absolute;
+    right: 16px;
+    top: 16px;
+}
+
+.answer-card.active .answer-correct {
+    display: inline-block;
+}
