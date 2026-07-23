@@ -144,27 +144,56 @@ php artisan serve
 
 ---
 
-# 📸 Application Preview
+<h2>📸 Application Preview</h2>
 
-> Screenshots will be added after the final release.
+<table>
+<tr>
+<td align="center"><b>Login Page</b></td>
+<td align="center"><b>Administrator Dashboard</b></td>
+</tr>
 
-| Login Page| Administrator Dashboard |
-|-------|-----------|
-| <img width="1900" height="943" alt="image" src="https://github.com/user-attachments/assets/5953a3f2-e09d-4ad4-84f6-f428e1fc9a95" />
- | <img width="1896" height="945" alt="image" src="https://github.com/user-attachments/assets/0806a3e2-8d62-4600-9d74-4be83f7ae0ea" />
- |
+<tr>
+<td>
+<img src="https://github.com/user-attachments/assets/5953a3f2-e09d-4ad4-84f6-f428e1fc9a95" width="100%">
+</td>
 
-| Teacher Dashboard | Question Bank |
-|---------------|-----------|
-| <img width="1896" height="946" alt="image" src="https://github.com/user-attachments/assets/0c74a39a-8b69-4f9b-be6c-e656d218a0c2" />
- | <img width="938" height="473" alt="image" src="https://github.com/user-attachments/assets/dd3b3afc-8e1d-428d-9986-090685b5a971" />
- |
+<td>
+<img src="https://github.com/user-attachments/assets/0806a3e2-8d62-4600-9d74-4be83f7ae0ea" width="100%">
+</td>
+</tr>
 
-| Quiz Page | Analytics Dashboard |
-|---------------|-----------|
-| <img width="638" height="342" alt="image" src="https://github.com/user-attachments/assets/08072892-bfde-4a0a-80f5-11b860bfa22d" />
- | <img width="939" height="474" alt="image" src="https://github.com/user-attachments/assets/d101883a-9042-4dfd-af42-b892467b11f1" />
- |
+<tr>
+<td align="center"><b>Teacher Dashboard</b></td>
+<td align="center"><b>Question Bank</b></td>
+</tr>
+
+<tr>
+<td>
+<img src="https://github.com/user-attachments/assets/0c74a39a-8b69-4f9b-be6c-e656d218a0c2" width="100%">
+</td>
+
+<td>
+<img src="https://github.com/user-attachments/assets/dd3b3afc-8e1d-428d-9986-090685b5a971" width="100%">
+</td>
+</tr>
+
+<tr>
+<td align="center"><b>Quiz Page</b></td>
+<td align="center"><b>Analytics Dashboard</b></td>
+</tr>
+
+<tr>
+<td>
+<img src="https://github.com/user-attachments/assets/08072892-bfde-4a0a-80f5-11b860bfa22d" width="100%">
+</td>
+
+<td>
+<img src="https://github.com/user-attachments/assets/d101883a-9042-4dfd-af42-b892467b11f1" width="100%">
+</td>
+</tr>
+
+</table>
+
 ---
 
 # 🎯 Main Functionalities
